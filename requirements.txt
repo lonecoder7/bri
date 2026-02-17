@@ -1,0 +1,9 @@
+streamlit
+google-generativeai
+transformers
+torch
+gTTS
+numpy
+scipy
+Pillow
+sentencepiece
